@@ -94,11 +94,81 @@ Ensure you have the following installed:
 - npm (Node Package Manager)
 - Firebase CLI (if managing Firebase configurations)
 
-### Steps to Run the Application
+## 📦 Install Dependencies
 
-1. **Clone the Repository**
-   ```bash
-   git clone https://github.com/igirishsivakumar17/CollabSphere.git
-   cd CollabSphere
-2. Install Dependences
-   For the client:
+### For the Client:
+```bash
+cd client
+npm install
+```
+
+### For the Server:
+```bash
+cd server
+npm install
+```
+
+---
+
+## 🔥 Set Up Firebase
+
+Add your Firebase project credentials to:
+
+```
+server/config/firebase.js
+```
+
+You can use a service account and initialize Firestore using `firebase-admin`.
+
+---
+
+## 🚀 Run the Application
+
+### Start the Frontend:
+```bash
+cd client
+npm run dev
+```
+
+### Start the Backend:
+```bash
+cd server
+npm start
+```
+
+---
+
+## 🌐 Access the Application
+
+Open your browser and navigate to:
+
+```
+http://localhost:5173
+```
+
+---
+
+## 🤝 Contribution Guidelines
+
+We welcome contributions to **CollabSphere**!
+
+1. Fork the repository and create a new feature branch.
+2. Make your changes and test them thoroughly.
+3. Submit a pull request with a clear explanation of the changes.
+
+---
+
+## 📄 License
+
+**CollabSphere** is licensed under the [MIT License](LICENSE).  
+You are free to use, modify, and distribute the code in accordance with the license terms.
+
+---
+
+## 📬 Contact
+
+For any questions, feedback, or support, please contact:
+
+**igirishsivakumar17**
+
+
